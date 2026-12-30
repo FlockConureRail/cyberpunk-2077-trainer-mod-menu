@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flockconurerail.github.io/cyberpunk-2077-trainer-mod-menu/sitemap.xml
